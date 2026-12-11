@@ -1,0 +1,13 @@
+{
+  "uuid": "reins@sanoriva.com",
+  "name": "Reins AI",
+  "description": "Lets Reins AI, the desktop app, see and use the windows of the apps you allow in it when you ask it to. It only obeys Reins AI running on this computer, with the key Reins AI keeps in your home folder; for anything else it does nothing.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48"
+  ],
+  "url": "https://github.com/sanoriva/reins-gnome-extension",
+  "version-name": "1.0"
+}
